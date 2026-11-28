@@ -199,7 +199,7 @@
 				<key>Comment</key>
 				<string>OC4VM-KEXT-06: Auto Package Installer</string>
 				<key>Enabled</key>
-				<true/>
+				<false/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/AutoPkgInstaller</string>
 				<key>MaxKernel</key>
@@ -689,7 +689,7 @@
     <key>PlatformInfo</key>
     <dict>
         <key>Automatic</key>
-        <true/>
+        <false/>
 		<key>CustomMemory</key>
 		<false/>
         <key>Generic</key>
@@ -773,9 +773,9 @@
 			<string></string>
 		</dict>
         <key>UpdateDataHub</key>
-        <true/>
+        <false/>
         <key>UpdateNVRAM</key>
-        <true/>
+        <false/>
         <key>UpdateSMBIOS</key>
         <true/>
         <key>UpdateSMBIOSMode</key>
@@ -926,7 +926,7 @@
 			<key>KeyForgetThreshold</key>
 			<integer>5</integer>
 			<key>KeySupport</key>
-			<false/>
+			<true/>
 			<key>KeySupportMode</key>
 			<string>Auto</string>
 			<key>KeySwap</key>
