@@ -45,8 +45,8 @@ with these guest OSes:
 
 using:
 
-* VMware Fusion Pro 25H2
-* VMware Workstation Pro 17.6 and 25H2 (Windows and Linux)
+* VMware Fusion Pro 25H2 and later versions
+* VMware Workstation Pro 17.6 and later versions
 
 > [!WARNING]  
 > VMware ESXi is not supported so please do not raise issues regarding ESXi.
