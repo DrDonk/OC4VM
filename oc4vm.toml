@@ -29,7 +29,7 @@ RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
 
 [intel-verbose]
-BUILD = '1'
+BUILD = '0'
 AMD = '0'
 BOOTARGS = 'keepsyms=1 -lilubetaall -v -no_compat_check -no_panic_dialog -liludbgall cwad=0xF cwae=0x10 hcalls=1'
 CSRCONFIG = 'EAAAAA=='
@@ -40,7 +40,7 @@ RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
 
 [intel-trace]
-BUILD = '1'
+BUILD = '0'
 AMD = '0'
 BOOTARGS = 'keepsyms=1 -lilubetaall -v -no_compat_check -no_panic_dialog -liludbgall serial=1 debug=2 -topo -cpuid cwad=0xF cwae=0x10 hcalls=1'
 CSRCONFIG = 'EAAAAA=='
@@ -76,7 +76,7 @@ RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
 
 [amd-verbose]
-BUILD = '1'
+BUILD = '0'
 AMD = '1'
 BOOTARGS = 'keepsyms=1 -lilubetaall -v -no_compat_check -no_panic_dialog -liludbgall cwad=0xF cwae=0x10 hcalls=1'
 CSRCONFIG = 'EAAAAA=='
@@ -87,7 +87,7 @@ RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
 
 [amd-trace]
-BUILD = '1'
+BUILD = '0'
 AMD = '1'
 BOOTARGS = 'keepsyms=1 -lilubetaall -v -no_compat_check -no_panic_dialog -liludbgall serial=1 debug=2 -topo -cpuid cwad=0xF cwae=0x10 hcalls=1'
 CSRCONFIG = 'EAAAAA=='

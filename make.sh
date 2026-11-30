@@ -152,7 +152,7 @@ do
     # Check if build disabled
     if [[ $BUILD == "0" ]]
     then
-        msg_error "\nSkipping $DESCRIPTION variant!"
+        msg_warning "\nSkipping $DESCRIPTION variant!"
         continue
     else
         msg_status "\nBuilding $DESCRIPTION variant..."
