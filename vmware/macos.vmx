@@ -17,6 +17,15 @@ efi.nvram.var.MLB = "M0000000000000001"
 efi.nvram.var.ROM = "%11%22%33%44%55%66"
 __Apple_Model_End__ = "VMware VMM"
 
+__OC4VM_NVRAM_Settings__ = "boot-args, SIP"
+guestinfo.ocnvram.0       = "7C436110-AB2A-4BBB-A880-FE41995C9F82:boot-args"
+guestinfo.ocnvram.0.type  = "string"
+guestinfo.ocnvram.0.value = "keepsyms=1 -lilubetaall -v -no_compat_check -no_panic_dialog -liludbgall cwad=0xF cwae=0x10 hcalls=1"
+
+guestinfo.ocnvram.1 = "7C436110-AB2A-4BBB-A880-FE41995C9F82:csr-active-config"
+guestinfo.ocnvram.1.type = "hex"
+guestinfo.ocnvram.1.value = "10000000"
+
 __macOS_Settings__ = ""
 guestOS = "darwin24-64"                   # Set macOS guest version
 smc.present = "FALSE"                     # SMC is emulated in OpenCore
