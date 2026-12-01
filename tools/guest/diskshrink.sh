@@ -8,21 +8,21 @@
 
 # Provide custom colors in Terminal for status and error messages
 msg_status() {
-  echo "\033[0;32m$1\033[0m"
+  printf '\033[0;32m%s\033[0m\n' "$1"
 }
 
 msg_warning() {
-  echo "\033[0;33m$1\033[0m"
+  printf '\033[0;33m%s\033[0m\n' "$1"
 }
 
 msg_error() {
-  echo "\033[0;31m$1\033[0m"
+  printf '\033[0;31m%s\033[0m\n' "$1" >&2
 }
 
 msg_status "OC4VM VMware Disk Shrink"
 
 msg_warning "VMware disk shrinking started"
-/Library/Application\ Support/VMware\ Tools/vmware-tools-daemon --cmd="disk.shrink"
+vmware-vdiskmanager -k macos.vmdk
 msg_status "VMware disk shrinking completed"
 
 exit 0
