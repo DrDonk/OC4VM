@@ -90,6 +90,7 @@ mkdir -p ./build/tools/macos 2>&1 >/dev/null
 mkdir -p ./build/tools/windows 2>&1 >/dev/null
 
 # Build guest tools
+run_jinja ./tools/guest/bootargs.zsh ./build/tools/guest/bootargs.zsh
 run_jinja ./tools/guest/cloak.zsh ./build/tools/guest/cloak.zsh
 run_jinja ./tools/guest/diskshrink.sh ./build/tools/guest/diskshrink.sh
 run_jinja ./tools/guest/diskzero.sh ./build/tools/guest/diskzero.sh
