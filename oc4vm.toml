@@ -28,28 +28,6 @@ DMG = 'release'
 RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
 
-[intel-verbose]
-BUILD = '0'
-AMD = '0'
-BOOTARGS = 'keepsyms=1 -no_compat_check -no_panic_dialog -v'
-CSRCONFIG = 'EAAAAA=='
-DEBUG = '0'
-DESCRIPTION = 'macOS Intel Verbose OC'
-DMG = 'release'
-RESOLUTION = '1440x900@32'
-TIMEOUT = '5'
-
-[intel-trace]
-BUILD = '0'
-AMD = '0'
-BOOTARGS = 'keepsyms=1 -no_compat_check -no_panic_dialog -v serial=1 debug=2 -topo -cpuid hcalls=1'
-CSRCONFIG = 'EAAAAA=='
-DEBUG = '1'
-DESCRIPTION = 'macOS Intel Trace OC'
-DMG = 'release'
-RESOLUTION = '1440x900@32'
-TIMEOUT = '0'
-
 [intel-debug]
 BUILD = '1'
 AMD = '0'
@@ -74,28 +52,6 @@ DESCRIPTION = 'macOS AMD Release OC'
 DMG = 'release'
 RESOLUTION = '1440x900@32'
 TIMEOUT = '5'
-
-[amd-verbose]
-BUILD = '0'
-AMD = '1'
-BOOTARGS = 'keepsyms=1 -no_compat_check -no_panic_dialog -v'
-CSRCONFIG = 'EAAAAA=='
-DEBUG = '0'
-DESCRIPTION = 'macOS AMD Verbose OC'
-DMG = 'release'
-RESOLUTION = '1440x900@32'
-TIMEOUT = '5'
-
-[amd-trace]
-BUILD = '0'
-AMD = '1'
-BOOTARGS = 'keepsyms=1 -no_compat_check -no_panic_dialog -v serial=1 debug=2 -topo -cpuid hcalls=1'
-CSRCONFIG = 'EAAAAA=='
-DEBUG = '1'
-DESCRIPTION = 'macOS AMD Trace OC'
-DMG = 'release'
-RESOLUTION = '1440x900@32'
-TIMEOUT = '0'
 
 [amd-debug]
 BUILD = '1'
