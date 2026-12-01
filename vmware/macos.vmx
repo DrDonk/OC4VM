@@ -21,7 +21,7 @@ __OC4VM_Config_Settings__ = ""
 guestinfo.oc4vm.boot-args = "keepsyms=1 -no_compat_check -no_panic_dialog"
 guestinfo.oc4vm.cloak = "FALSE"
 guestinfo.oc4vm.csr-active-config = "0x10"
-guestinfo.oc4vm.timeout = "0"
+guestinfo.oc4vm.timeout = "5"
 
 __macOS_Settings__ = ""
 guestOS = "darwin24-64"                   # Set macOS guest version
