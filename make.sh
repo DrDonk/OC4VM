@@ -90,11 +90,11 @@ mkdir -p ./build/tools/macos 2>&1 >/dev/null
 mkdir -p ./build/tools/windows 2>&1 >/dev/null
 
 # Build guest tools
-run_jinja ./tools/guest/bootargs.zsh ./build/tools/guest/bootargs.zsh
-run_jinja ./tools/guest/cloak.zsh ./build/tools/guest/cloak.zsh
+# run_jinja ./tools/guest/bootargs.zsh ./build/tools/guest/bootargs.zsh
+# run_jinja ./tools/guest/cloak.zsh ./build/tools/guest/cloak.zsh
 run_jinja ./tools/guest/diskshrink.sh ./build/tools/guest/diskshrink.sh
 run_jinja ./tools/guest/diskzero.sh ./build/tools/guest/diskzero.sh
-run_jinja ./tools/guest/sipflags.zsh ./build/tools/guest/sipflags.zsh
+# run_jinja ./tools/guest/sipflags.zsh ./build/tools/guest/sipflags.zsh
 run_jinja ./tools/guest/solarium.zsh ./build/tools/guest/solarium.zsh
 run_jinja ./tools/guest/sysinfo.sh ./build/tools/guest/sysinfo.sh
 cp -v ./tools/guest/tanoe ./build/tools/guest/tanoe
@@ -107,8 +107,8 @@ chmod +x ./build/tools/guest/*
 # Build host tools
 # - Linux
 run_jinja ./tools/host/common/diskshrink.sh ./build/tools/linux/diskshrink.sh
-run_jinja ./tools/host/common/macguest.sh ./build/tools/linux/macguest.sh
-run_jinja ./tools/host/common/spoof.sh ./build/tools/linux/spoof.sh
+# run_jinja ./tools/host/common/macguest.sh ./build/tools/linux/macguest.sh
+# run_jinja ./tools/host/common/spoof.sh ./build/tools/linux/spoof.sh
 cp -v ./tools/host/linux/cpuid ./build/tools/linux/cpuid
 cp -v ./tools/host/linux/macserial ./build/tools/linux/macserial
 cp -v ./tools/host/linux/macrecovery ./build/tools/linux/macrecovery
@@ -118,8 +118,8 @@ chmod +x ./build/tools/linux/*
 
 # - macOS
 run_jinja ./tools/host/common/diskshrink.sh ./build/tools/macos/diskshrink.sh
-run_jinja ./tools/host/common/macguest.sh ./build/tools/macos/macguest.sh
-run_jinja ./tools/host/common/spoof.sh ./build/tools/macos/spoof.sh
+# run_jinja ./tools/host/common/macguest.sh ./build/tools/macos/macguest.sh
+# run_jinja ./tools/host/common/spoof.sh ./build/tools/macos/spoof.sh
 cp -v ./tools/host/macos/cpuid ./build/tools/macos/cpuid
 cp -v ./tools/host/macos/macserial ./build/tools/macos/macserial
 cp -v ./tools/host/macos/macrecovery ./build/tools/macos/macrecovery
@@ -129,9 +129,9 @@ chmod +x ./build/tools/macos/*
 
 # - Windows
 run_jinja ./tools/host/windows/diskshrink.cmd ./build/tools/windows/diskshrink.cmd
-run_jinja ./tools/host/windows/spoof.cmd ./build/tools/windows/spoof.cmd
+# run_jinja ./tools/host/windows/spoof.cmd ./build/tools/windows/spoof.cmd
 cp -v ./tools/host/windows/cpuid.exe ./build/tools/windows/cpuid.exe
-cp -v ./tools/host/windows/macguest.exe ./build/tools/windows/macguest.exe
+# cp -v ./tools/host/windows/macguest.exe ./build/tools/windows/macguest.exe
 cp -v ./tools/host/windows/macserial.exe ./build/tools/windows/macserial.exe
 cp -v ./tools/host/windows/macrecovery.exe ./build/tools/windows/macrecovery.exe
 cp -v ./tools/host/windows/recoveryOS.exe ./build/tools/windows/recoveryOS.exe
