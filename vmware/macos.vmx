@@ -19,7 +19,8 @@ __Apple_Model_End__ = "VMware VMM"
 
 __OC4VM_Config_Settings__ = ""
 guestinfo.oc4vm.boot-args = "keepsyms=1 -no_compat_check -no_panic_dialog"
-guestinfo.oc4vm.csr-active-config = "0x7f"
+guestinfo.oc4vm.cloak = "FALSE"
+guestinfo.oc4vm.csr-active-config = "0x10"
 guestinfo.oc4vm.timeout = "0"
 
 __macOS_Settings__ = ""
