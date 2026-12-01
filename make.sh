@@ -104,8 +104,7 @@ chmod +x ./build/tools/guest/*
 # Build host tools
 # - Linux
 run_jinja ./tools/host/common/diskshrink.sh ./build/tools/linux/diskshrink.sh
-cp -v ./tools/host/linux/cpuid ./build/tools/linux/cpuid
-cp -v ./tools/host/linux/macserial ./build/tools/linux/macserial
+cp -v ./tools/host/linux/macguest ./build/tools/linux/macguest
 cp -v ./tools/host/linux/macrecovery ./build/tools/linux/macrecovery
 cp -v ./tools/host/linux/recoveryOS ./build/tools/linux/recoveryOS
 cp -v ./tools/host/linux/vmxtool ./build/tools/linux/vmxtool
@@ -113,8 +112,7 @@ chmod +x ./build/tools/linux/*
 
 # - macOS
 run_jinja ./tools/host/common/diskshrink.sh ./build/tools/macos/diskshrink.sh
-cp -v ./tools/host/macos/cpuid ./build/tools/macos/cpuid
-cp -v ./tools/host/macos/macserial ./build/tools/macos/macserial
+cp -v ./tools/host/macos/macguest ./build/tools/macos/macguest
 cp -v ./tools/host/macos/macrecovery ./build/tools/macos/macrecovery
 cp -v ./tools/host/macos/recoveryOS ./build/tools/macos/recoveryOS
 cp -v ./tools/host/macos/vmxtool ./build/tools/macos/vmxtool
@@ -122,8 +120,7 @@ chmod +x ./build/tools/macos/*
 
 # - Windows
 run_jinja ./tools/host/windows/diskshrink.cmd ./build/tools/windows/diskshrink.cmd
-cp -v ./tools/host/windows/cpuid.exe ./build/tools/windows/cpuid.exe
-cp -v ./tools/host/windows/macserial.exe ./build/tools/windows/macserial.exe
+cp -v ./tools/host/windows/macguest.exe ./build/tools/windows/macguest.exe
 cp -v ./tools/host/windows/macrecovery.exe ./build/tools/windows/macrecovery.exe
 cp -v ./tools/host/windows/recoveryOS.exe ./build/tools/windows/recoveryOS.exe
 cp -v ./tools/host/windows/vmxtool.exe ./build/tools/windows/vmxtool.exe
