@@ -53,7 +53,7 @@ build_opencore() {
     mkdir -v -p /Volumes/OPENCORE/OC4VM/tools
     cp -rv ./build/tools/guest/* /Volumes/OPENCORE/OC4VM/tools
     mkdir -v -p /Volumes/OPENCORE/OC4VM/vmware
-    cp -rv ./build/packages/VMware_Tools.pkg /Volumes/OPENCORE/OC4VM/vmware/VMware_Tools.pkg
+    cp -rv ./build/packages/VMware-Tools.pkg /Volumes/OPENCORE/OC4VM/vmware/VMware-Tools.pkg
     rm -rf /Volumes/OPENCORE/.fseventsd
     dot_clean -m /Volumes/OPENCORE
     SetFile -a C /Volumes/OPENCORE
@@ -127,7 +127,7 @@ cp -v ./tools/host/windows/vmxtool.exe ./build/tools/windows/vmxtool.exe
 
 # Copy VMware guest tools package
 mkdir -p ./build/packages 2>&1 >/dev/null
-cp -v ./packages/VMware_Tools.pkg ./build/packages/VMware_Tools.pkg
+cp -v ./packages/VMware-Tools.pkg ./build/packages/VMware-Tools.pkg
 
 # Build OC4VM disk images
 VARIANTS=("${(f)$(./utilities/stoml oc4vm.toml . | tr ' ' '\n')}")
