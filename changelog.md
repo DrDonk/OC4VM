@@ -8,6 +8,7 @@ Changelogs can also be found online https://github.com/DrDonk/OC4VM/releases
 * Upgraded vmxtool recoveryOS and macrecovery to universal binaries
 * VMware Guest Tools package is now in /Volumes/Opencore/OC4VM/vmware
 * VMware tools ISOs have been moved to the tools/vmware folder
+* Removed rarely used opencore.iso variants as superceded by new Lilu plugin for NVRAM handling
 * Reverted the supplied macOS sparse virtual disk from 500GB to 128
 * Fixed some missing quotes in the template VMX file
 * Set Haswell CPU as default generation for CPUID querying in the kernel
