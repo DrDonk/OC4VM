@@ -3,17 +3,20 @@
 Changelogs can also be found online https://github.com/DrDonk/OC4VM/releases
 
 ## yyyy-mm-dd 4.0.0
-* VMware Guest Tools are now automartically installed during macOS installation
+* New Lilu plugins allow NVRAM and Timeout to be set in the VMX file
+* New macguest web page and tool for editing OC4VM VMX parameters
+* Upgraded vmxtool recoveryOS and macrecovery to universal binaries
+* VMware Guest Tools package is now in /Volumes/Opencore/OC4VM/vmware
 * VMware tools ISOs have been moved to the tools/vmware folder
 * Reverted the supplied macOS sparse virtual disk from 500GB to 128
 * Fixed some missing quotes in the template VMX file
 * Set Haswell CPU as default generation for CPUID querying in the kernel
   * Fixes panics with Intel CPUs after Tiger Lake
   * AMD variant uses this to ensure vaild CPU type is passed to kernel
-* Set a default Model and Board to iMac19,2 as fix for board-id not found errors
+* Forked Lilu.kext to fix VMware board errors due to VMware SMBIOS and DeviceTree handling
+* Set a default Model and Board to VMware20,1 and VMM-X86_64 as fix for board-id not found errors
 * Set dummy serial number, MLB and ROM in VMX file
 * Set BIOS maker and verison to Apple 9999.999.999.999.999
-* Upgraded vmxtool recoveryOS and macrecovery to universal binaries
 
 ## 2026-08-21 3.0.1
 * Increased the supplied macOS sparse virtual disk from 128GB to 500GB
