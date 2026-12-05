@@ -6,8 +6,8 @@ Changelogs can also be found online https://github.com/DrDonk/OC4VM/releases
 * New Lilu plugins allow NVRAM and Timeout to be set in the VMX file
 * New macguest web page and tool for editing OC4VM VMX parameters
 * Upgraded vmxtool recoveryOS and macrecovery to universal binaries
-* VMware Guest Tools package is now in /Volumes/Opencore/OC4VM/vmware
-* VMware tools ISOs have been moved to the tools/vmware folder
+* VMware Guest Tools package is now in /Volumes/OPENCORE/OC4VM/vmware/VMWARE-TOOLS.pkg
+* VMware Guest Tools ISOs have been moved to the tools/vmware folder
 * Removed rarely used opencore.iso variants as superceded by new Lilu plugin for NVRAM handling
 * Reverted the supplied macOS sparse virtual disk from 500GB to 128
 * Fixed some missing quotes in the template VMX file
