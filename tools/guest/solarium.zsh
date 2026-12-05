@@ -59,6 +59,7 @@ fi
 # 4. Apply Desktop appearance settings
 echo "Configuring Desktop appearance settings..."
 defaults write -g com.apple.SwiftUI.DisableSolarium -bool $DISABLE_FLAG
+defaults write -g METAL_ERROR_MODE -int 5
 
 # 5. Apply FeatureFlag settings
 echo "Updating SwiftUI Solarium feature flags (root required)..."
