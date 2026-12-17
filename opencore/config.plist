@@ -233,7 +233,7 @@
 		<key>Emulate</key>
 		<dict>
 		    <key>Cpuid1Data</key>
-			<data>wwYDAAAAAAAAAAAAAAAAAA==</data>
+			<data>qQYDAAAAAAAAAAAAAAAAAA==</data>
 			<key>Cpuid1Mask</key>
 			<data>////AAAAAAAAAAAAAAAAAA==</data>
 			<key>DummyPowerManagement</key>
