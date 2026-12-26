@@ -282,6 +282,36 @@
 		<array/>
 		<key>Patch</key>
 		<array>
+    		<dict>
+    			<key>Arch</key>
+    			<string>x86_64</string>
+    			<key>Base</key>
+    			<string>_authenticate_root_hash</string>
+    			<key>Comment</key>
+    			<string>OC4VM-AVX2-01: Disable Root Hash validation</string>
+    			<key>Count</key>
+    			<integer>0</integer>
+    			<key>Enabled</key>
+    			<true/>
+    			<key>Find</key>
+    			<data></data>
+    			<key>Identifier</key>
+    			<string>com.apple.filesystems.apfs</string>
+    			<key>Limit</key>
+    			<integer>0</integer>
+    			<key>Mask</key>
+    			<data></data>
+    			<key>MaxKernel</key>
+    			<string></string>
+    			<key>MinKernel</key>
+    			<string>20.0.0</string>
+    			<key>Replace</key>
+    			<data>uAAAAADD</data>
+    			<key>ReplaceMask</key>
+    			<data></data>
+    			<key>Skip</key>
+    			<integer>0</integer>
+    		</dict>
 {%- if AMD == '1' %}
 			<dict>
 				<key>Arch</key>
