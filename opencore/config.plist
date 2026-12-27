@@ -223,7 +223,7 @@
 				<key>MaxKernel</key>
 				<string>25.99.99</string>
 				<key>MinKernel</key>
-				<string>20.0.0</string>
+				<string>22.0.0</string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
 			</dict>
@@ -244,7 +244,8 @@
 				<string>20.0.0</string>
 				<key>PlistPath</key>
 				<string>Contents/Info.plist</string>
-			</dict>			<dict>
+			</dict>
+			<dict>
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>BundlePath</key>
@@ -255,6 +256,24 @@
 				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/VMwareGfx</string>
+				<key>MaxKernel</key>
+				<string>25.99.99</string>
+				<key>MinKernel</key>
+				<string>20.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
+				<string>vmhgfs.kext</string>
+				<key>Comment</key>
+				<string>OC4VM-KEXT-10: vmhgfs shared folders support</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string>Contents/MacOS/vmhgfs</string>
 				<key>MaxKernel</key>
 				<string>25.99.99</string>
 				<key>MinKernel</key>
@@ -304,7 +323,7 @@
     			<key>MaxKernel</key>
     			<string></string>
     			<key>MinKernel</key>
-    			<string>20.0.0</string>
+    			<string>22.0.0</string>
     			<key>Replace</key>
     			<data>uAAAAADD</data>
     			<key>ReplaceMask</key>
